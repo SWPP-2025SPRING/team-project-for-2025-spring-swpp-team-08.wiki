@@ -1,1 +1,10 @@
-Welcome to the team-project-for-2025-spring-swpp-team-08 wiki!
+# 2025 소개원실 team8
+
+
+### Members
+김다은
+김세현
+김태윤
+양태현
+윤상민
+
